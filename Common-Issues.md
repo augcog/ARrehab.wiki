@@ -5,6 +5,6 @@ Often times `ARrehab/ARrehab.xcodeproj/project.pbxproj` can run into merge confl
 
 # Compilation Errors
 If it complains about an .rcproject, check to see if all assets are downloaded.
-1. Launch the .rcproject in Reality Compser
+1. Launch the .rcproject in Reality Composer
 2. Click on the info button (upper right hand corner)
 3. Download all.
