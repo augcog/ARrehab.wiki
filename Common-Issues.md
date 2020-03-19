@@ -1,3 +1,7 @@
+# Bad Credentials
+When building if you run into an unexpected bad credentials error, it's probably because someone else built on their machine. Simply go to the project and update your credentials.
+- Be sure to update both your team and the package name.
+
 # Merge Conflicts
 
 Often times `ARrehab/ARrehab.xcodeproj/project.pbxproj` can run into merge conflicts when two people add or rename a file at a time. This can be simply solved by accepting both changes.
